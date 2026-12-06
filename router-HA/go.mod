@@ -3,7 +3,7 @@ module router-HA
 go 1.27.0
 
 require (
-	github.com/go-viper/mapstructure/v2 v2.4.0
+	github.com/go-viper/mapstructure/v2 v2.5.0
 	github.com/hilmoo/f6201B-ssid v0.0.0-20261028025829-1ec20685f27b
 	github.com/knadh/koanf/parsers/yaml v1.1.1
 	github.com/knadh/koanf/providers/file v1.2.1
